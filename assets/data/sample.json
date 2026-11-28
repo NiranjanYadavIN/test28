@@ -1,0 +1,5 @@
+{
+  "project": "Android Demo Project",
+  "items": ["alpha", "beta", "gamma"],
+  "demo": true
+}

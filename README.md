@@ -1,3 +1,4 @@
-# Zip2Git Demo Project
+# Android Demo Project
 
-This is a sample project for demonstrating file uploads to GitHub using Zip2Git.
+This is a sample project created for a GitHub upload demonstration.
+It contains small example files and folders only.
